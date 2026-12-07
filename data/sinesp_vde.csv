@@ -7690,7 +7690,7 @@
 2026,2026-10-01,CE,Apreensão de Cocaína,0.0,0.0,0.0,0.0,0.0,19176.0,19176.0,kg
 2026,2026-10-01,CE,Apreensão de Maconha,0.0,0.0,0.0,0.0,0.0,93922.0,93922.0,kg
 2026,2026-10-01,CE,Arma de Fogo Apreendida,0.0,370.0,0.0,0.0,0.0,0.0,370.0,ocorrencias
-2026,2026-10-01,CE,Atendimento pré-hospitalar,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ocorrencias
+2026,2026-10-01,CE,Atendimento pré-hospitalar,0.0,59.0,0.0,0.0,0.0,0.0,59.0,ocorrencias
 2026,2026-10-01,CE,Busca e salvamento,0.0,1848.0,0.0,0.0,0.0,0.0,1848.0,ocorrencias
 2026,2026-10-01,CE,Combate a incêndios,0.0,1607.0,0.0,0.0,0.0,0.0,1607.0,ocorrencias
 2026,2026-10-01,CE,Emissão de Alvarás de licença,0.0,3317.0,0.0,0.0,0.0,0.0,3317.0,ocorrencias
@@ -8066,8 +8066,8 @@
 2026,2026-10-01,PR,Busca e salvamento,0.0,1824.0,0.0,0.0,0.0,0.0,1824.0,ocorrencias
 2026,2026-10-01,PR,Combate a incêndios,0.0,817.0,0.0,0.0,0.0,0.0,817.0,ocorrencias
 2026,2026-10-01,PR,Emissão de Alvarás de licença,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ocorrencias
-2026,2026-10-01,PR,Estupro,348.0,0.0,289.0,59.0,0.0,0.0,348.0,vitimas
-2026,2026-10-01,PR,Estupro de vulnerável,93.0,0.0,84.0,8.0,1.0,0.0,93.0,vitimas
+2026,2026-10-01,PR,Estupro,98.0,0.0,89.0,8.0,1.0,0.0,98.0,vitimas
+2026,2026-10-01,PR,Estupro de vulnerável,360.0,0.0,300.0,60.0,0.0,0.0,360.0,vitimas
 2026,2026-10-01,PR,Feminicídio,5.0,0.0,5.0,0.0,0.0,0.0,5.0,vitimas
 2026,2026-10-01,PR,Furto de veículo,0.0,527.0,0.0,0.0,0.0,0.0,527.0,ocorrencias
 2026,2026-10-01,PR,Homicídio doloso,78.0,0.0,2.0,76.0,0.0,0.0,78.0,vitimas
@@ -8307,37 +8307,37 @@
 2026,2026-10-01,SE,Tentativa de feminicídio,3.0,0.0,3.0,0.0,0.0,0.0,3.0,vitimas
 2026,2026-10-01,SE,Tentativa de homicídio,68.0,0.0,14.0,53.0,1.0,0.0,68.0,vitimas
 2026,2026-10-01,SE,Tráfico de drogas,0.0,93.0,0.0,0.0,0.0,0.0,93.0,ocorrencias
-2026,2026-10-01,SP,Apreensão de Cocaína,0.0,0.0,0.0,0.0,0.0,726060.0,726060.0,kg
-2026,2026-10-01,SP,Apreensão de Maconha,0.0,0.0,0.0,0.0,0.0,8110025.0,8110025.0,kg
-2026,2026-10-01,SP,Arma de Fogo Apreendida,0.0,1153.0,0.0,0.0,0.0,0.0,1153.0,ocorrencias
+2026,2026-10-01,SP,Apreensão de Cocaína,0.0,0.0,0.0,0.0,0.0,3689163.0,3689163.0,kg
+2026,2026-10-01,SP,Apreensão de Maconha,0.0,0.0,0.0,0.0,0.0,18088700.0,18088700.0,kg
+2026,2026-10-01,SP,Arma de Fogo Apreendida,0.0,1155.0,0.0,0.0,0.0,0.0,1155.0,ocorrencias
 2026,2026-10-01,SP,Atendimento pré-hospitalar,0.0,17423.0,0.0,0.0,0.0,0.0,17423.0,ocorrencias
 2026,2026-10-01,SP,Busca e salvamento,0.0,7517.0,0.0,0.0,0.0,0.0,7517.0,ocorrencias
 2026,2026-10-01,SP,Combate a incêndios,0.0,1756.0,0.0,0.0,0.0,0.0,1756.0,ocorrencias
 2026,2026-10-01,SP,Emissão de Alvarás de licença,0.0,22168.0,0.0,0.0,0.0,0.0,22168.0,ocorrencias
 2026,2026-10-01,SP,Estupro,324.0,0.0,306.0,18.0,0.0,0.0,324.0,vitimas
-2026,2026-10-01,SP,Estupro de vulnerável,1089.0,0.0,896.0,188.0,5.0,0.0,1089.0,vitimas
+2026,2026-10-01,SP,Estupro de vulnerável,1088.0,0.0,896.0,187.0,5.0,0.0,1088.0,vitimas
 2026,2026-10-01,SP,Feminicídio,22.0,0.0,22.0,0.0,0.0,0.0,22.0,vitimas
-2026,2026-10-01,SP,Furto de veículo,0.0,7875.0,0.0,0.0,0.0,0.0,7875.0,ocorrencias
-2026,2026-10-01,SP,Homicídio doloso,183.0,0.0,8.0,173.0,2.0,0.0,183.0,vitimas
-2026,2026-10-01,SP,Lesão corporal seguida de morte,6.0,0.0,0.0,6.0,0.0,0.0,6.0,vitimas
-2026,2026-10-01,SP,Mandado de prisão cumprido,0.0,5929.0,0.0,0.0,0.0,0.0,5929.0,ocorrencias
+2026,2026-10-01,SP,Furto de veículo,0.0,7853.0,0.0,0.0,0.0,0.0,7853.0,ocorrencias
+2026,2026-10-01,SP,Homicídio doloso,181.0,0.0,9.0,170.0,2.0,0.0,181.0,vitimas
+2026,2026-10-01,SP,Lesão corporal seguida de morte,5.0,0.0,0.0,5.0,0.0,0.0,5.0,vitimas
+2026,2026-10-01,SP,Mandado de prisão cumprido,0.0,5467.0,0.0,0.0,0.0,0.0,5467.0,ocorrencias
 2026,2026-10-01,SP,Morte de Agente do Estado,0.0,0.0,0.0,0.0,0.0,0.0,0.0,vitimas
-2026,2026-10-01,SP,Morte no trânsito ou em decorrência dele (exceto homicídio doloso),364.0,0.0,82.0,281.0,1.0,0.0,364.0,vitimas
+2026,2026-10-01,SP,Morte no trânsito ou em decorrência dele (exceto homicídio doloso),364.0,0.0,82.0,282.0,0.0,0.0,364.0,vitimas
 2026,2026-10-01,SP,Morte por intervenção de Agente do Estado,90.0,0.0,3.0,85.0,2.0,0.0,90.0,vitimas
-2026,2026-10-01,SP,Mortes a esclarecer (sem indício de crime),234.0,0.0,31.0,190.0,13.0,0.0,234.0,vitimas
+2026,2026-10-01,SP,Mortes a esclarecer (sem indício de crime),238.0,0.0,30.0,195.0,13.0,0.0,238.0,vitimas
 2026,2026-10-01,SP,Mortes no trânsito,16.0,0.0,6.0,10.0,0.0,0.0,16.0,vitimas
 2026,2026-10-01,SP,Pessoa Desaparecida,2115.0,0.0,730.0,1378.0,7.0,0.0,2115.0,vitimas
 2026,2026-10-01,SP,Pessoa Localizada,1379.0,0.0,490.0,884.0,5.0,0.0,1379.0,vitimas
-2026,2026-10-01,SP,Realização de vistorias,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ocorrencias
+2026,2026-10-01,SP,Realização de vistorias,0.0,11363.0,0.0,0.0,0.0,0.0,11363.0,ocorrencias
 2026,2026-10-01,SP,Roubo a instituição financeira,0.0,0.0,0.0,0.0,0.0,0.0,0.0,ocorrencias
-2026,2026-10-01,SP,Roubo de carga,0.0,198.0,0.0,0.0,0.0,0.0,198.0,ocorrencias
-2026,2026-10-01,SP,Roubo de veículo,0.0,1615.0,0.0,0.0,0.0,0.0,1615.0,ocorrencias
+2026,2026-10-01,SP,Roubo de carga,0.0,204.0,0.0,0.0,0.0,0.0,204.0,ocorrencias
+2026,2026-10-01,SP,Roubo de veículo,0.0,1611.0,0.0,0.0,0.0,0.0,1611.0,ocorrencias
 2026,2026-10-01,SP,Roubo seguido de morte (latrocínio),12.0,0.0,2.0,10.0,0.0,0.0,12.0,vitimas
-2026,2026-10-01,SP,Suicídio,193.0,0.0,45.0,148.0,0.0,0.0,193.0,vitimas
-2026,2026-10-01,SP,Suicídio de Agente do Estado,3.0,0.0,0.0,3.0,0.0,0.0,3.0,vitimas
-2026,2026-10-01,SP,Tentativa de feminicídio,96.0,0.0,92.0,4.0,0.0,0.0,96.0,vitimas
-2026,2026-10-01,SP,Tentativa de homicídio,308.0,0.0,36.0,267.0,5.0,0.0,308.0,vitimas
-2026,2026-10-01,SP,Tráfico de drogas,0.0,4003.0,0.0,0.0,0.0,0.0,4003.0,ocorrencias
+2026,2026-10-01,SP,Suicídio,191.0,0.0,44.0,147.0,0.0,0.0,191.0,vitimas
+2026,2026-10-01,SP,Suicídio de Agente do Estado,5.0,0.0,0.0,5.0,0.0,0.0,5.0,vitimas
+2026,2026-10-01,SP,Tentativa de feminicídio,94.0,0.0,90.0,4.0,0.0,0.0,94.0,vitimas
+2026,2026-10-01,SP,Tentativa de homicídio,306.0,0.0,36.0,265.0,5.0,0.0,306.0,vitimas
+2026,2026-10-01,SP,Tráfico de drogas,0.0,4004.0,0.0,0.0,0.0,0.0,4004.0,ocorrencias
 2026,2026-10-01,TO,Apreensão de Cocaína,0.0,0.0,0.0,0.0,0.0,1317.0,1317.0,kg
 2026,2026-10-01,TO,Apreensão de Maconha,0.0,0.0,0.0,0.0,0.0,5312.0,5312.0,kg
 2026,2026-10-01,TO,Arma de Fogo Apreendida,0.0,106.0,0.0,0.0,0.0,0.0,106.0,ocorrencias
